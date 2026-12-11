@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+This project implements a 24-hour digital clock in Verilog. It counts seconds, minutes, and hours based on an input clock signal. Seconds increment up to 59, then reset, minutes increase, and the same logic applies to hours, cycling back every 24 hours
 
 ## How to test
 
-Explain how to use your project
+You can test it using a Verilog testbench by providing a clock signal and checking that seconds, minutes, and hours increment correctly.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+program the design onto an FPGA and verify the time display on the 7-segment display.
